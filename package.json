@@ -1,0 +1,13 @@
+{
+  "name": "render-ig-bridge",
+  "version": "5.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js && node browser-test.js && node verify.js && node adapter-test.js",
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ig-bridge-51
+    runtime: docker
+    plan: free
+    envVars:
+      - key: STATE_KEY
+        sync: false
+      - key: WAKE_KEY
+        sync: false

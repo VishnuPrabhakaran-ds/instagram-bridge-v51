@@ -1,0 +1,10 @@
+node_modules/
+*.env
+.env*
+Owner.gs
+*.key
+*.auth
+*.zip
+public-result.json
+Bridge51-private*/
+
